@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img"><title>PORTFOLIO</title><style>text{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#f5f7ff}
+.t{font-family:Impact,"Arial Black","Roboto Condensed",sans-serif;font-weight:400;letter-spacing:1px}
+.m{font-family:Consolas,Menlo,"Roboto Mono",monospace;font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}.sh{animation:sh 3.5s ease-in-out infinite}@keyframes sh{0%,55%{transform:translateX(-120px)}100%{transform:translateX(420px)}}</style><defs></defs><clipPath id="k"><path d="M18 4H296L282 60H4Z"/></clipPath><path d="M18 4H296L282 60H4Z" fill="#d3142a" stroke="#fff" stroke-width="3"/><g clip-path="url(#k)"><path class="sh" d="M20 0H60L40 64H0Z" fill="#fff" opacity=".3"/></g><text class="t" x="150" y="42" font-size="28" text-anchor="middle">PORTFOLIO</text></svg>
