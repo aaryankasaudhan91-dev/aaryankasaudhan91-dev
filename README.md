@@ -39,6 +39,21 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
+<img src="./assets/h-opensource.svg" width="100%" alt="Team-ups: open source contributions">
+
+<p>I also contribute to <b>open source</b>, mostly backend work in Python and Node.js.</p>
+
+<a href="https://github.com/sattiku/haqdaar/pull/48"><img src="./assets/os-haqdaar.svg" width="100%" alt="Merged in Haqdaar: results now print black on white in dark mode, with a test that keeps it that way."></a>
+
+<p align="center">More pull requests, with their live status 👇</p>
+
+<p align="center">
+<a href="https://github.com/HarshDubey23/SELLABLE/pull/367"><img src="https://img.shields.io/github/pulls/detail/state/HarshDubey23/SELLABLE/367?label=SELLABLE&style=for-the-badge&labelColor=07070F" alt="SELLABLE pull request 367: current status"></a>
+<a href="https://github.com/loopbackio/loopback-next/pull/11966"><img src="https://img.shields.io/github/pulls/detail/state/loopbackio/loopback-next/11966?label=LoopBack&style=for-the-badge&labelColor=07070F" alt="LoopBack pull request 11966: current status"></a>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
 <img src="./assets/h-canon.svg" width="100%" alt="Canon events: wins and work">
 
 <img src="./assets/canon.svg" width="100%" alt="First Runner-Up, Pitchathon 1.0. First Runner-Up, Technovate 26 (Code of Spades) Project Competition at RAIT. Second Runner-Up, Genesis 1.0 by GDG LTCE, with MEALers Connect. Web Development Intern, Codomax Digital Solutions, Aug to Oct 2026.">
